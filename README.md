@@ -21,6 +21,9 @@ Completed: 2026
 Rosebank International | 2023  
 Graduated: 2024 | Passed with Distinctions
 
+**National Senior Certificate**
+Rustenburg Technical High School  | 2016 - 2022
+
 ---
 
 ## 💻 Technical Skills
