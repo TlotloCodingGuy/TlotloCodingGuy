@@ -1,5 +1,5 @@
 
-# Hi, I'm Tlotlo Gabanatlhake 👋
+# Hi, I'm Honest Tlotlo Gabanatlhake 👋
 
 ### Information Technology | Business Systems | IT Support
 
